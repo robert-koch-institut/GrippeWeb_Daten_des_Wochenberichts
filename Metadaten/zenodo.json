@@ -71,8 +71,8 @@
     "Epidemiology"
   ],
   "subjects": [],
-  "publication_date": "2026-12-17",
-  "version": "2026-12-15",
+  "publication_date": "2026-12-24",
+  "version": "2026-12-22",
   "related_identifiers": [
     {
       "identifier": "https://github.com/robert-koch-institut/GrippeWeb_Daten_des_Wochenberichts",
@@ -87,8 +87,8 @@
   ],
   "dates": [
     {
-      "start": "2026-12-15T04:52:53+01:00",
-      "end": "2026-12-15T04:52:53+01:00",
+      "start": "2026-12-22T05:46:56+01:00",
+      "end": "2026-12-22T05:46:56+01:00",
       "type": "Created",
       "description": "Date when the published data was created"
     }
